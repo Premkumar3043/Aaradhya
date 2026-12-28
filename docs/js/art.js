@@ -54,8 +54,4 @@ function templeArt(kind = "gopuram", sky = ["#191919", "#642D32", "#C49A48"], ti
   </svg>`;
 }
 
-/* Photo on top of illustration. Missing photo file -> illustration stays visible. */
-function media(photo, svg, alt) {
-  const img = photo ? `<img src="${photo}" alt="${alt}" loading="lazy" decoding="async" onload="this.classList.add('ok')" onerror="this.remove()">` : "";
-  return `<span class="media">${svg}${img}</span>`;
-}
+export {templeArt};
