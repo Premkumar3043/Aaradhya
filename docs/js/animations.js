@@ -1,3 +1,4 @@
+import {gsap} from "gsap"; import {ScrollTrigger} from "gsap/ScrollTrigger"; import Lenis from "lenis";
 /* Aaradhya motion system.
    Adapted from the supplied Selene project: Lenis advances in one RAF loop,
    scroll-linked visuals subscribe to that loop, and content reveals use a
@@ -422,3 +423,4 @@ const Anim = (() => {
 
   return { on, intro, heroIn, reveal, scrollFx, dialogIn, pop, initSmoothScroll, scrollTo, setScrollStopped };
 })();
+export default Anim;
